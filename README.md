@@ -1,6 +1,15 @@
 # climate-change-kg-docker
 Docker setup for Climate Change Knowledge Graph instance
 
+> **Superseded** by the setup in
+> [`deployment/`](https://github.com/hacid-project/climate-change-kg/tree/main/deployment) of
+> [hacid-project/climate-change-kg](https://github.com/hacid-project/climate-change-kg). There,
+> [knowledge-graph-serve](https://github.com/miguel76/knowledge-graph-serve) loads each new release from Zenodo by
+> itself, behind an nginx installed on the server whose certificate is renewed automatically. Its
+> [README](https://github.com/hacid-project/climate-change-kg/blob/main/deployment/README.md) describes the setup and
+> the move from this repository, including how to keep the cases endpoint (`/climate-change-kg-cases/sparql`), the one
+> part of this setup it does not cover. The instructions below describe the previous setup and are kept for reference.
+
 ## Get the RDF Dump
 
 Get the RDF dump file in one these two ways:
